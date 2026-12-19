@@ -2,7 +2,9 @@
 
 让单轴设备跟着《PUKEY GODDESS SHOT TRICK》（酒鬼女神）的酒局一起动：举杯提前出动、小口大口节奏分明、出牌快速折返、大额结算与终局加强、待机跟随女神动作，另附一个对白彩蛋。
 
-> **下载**：[Releases · v1.0.0](https://github.com/Oblivious0214/PGST-Link/releases/latest)（`PGST-Release-1.0.0-27263398.zip`，含 UE4SS 加载器，解压即装）
+> **下载**：[Releases · v1.0.1](https://github.com/Oblivious0214/PGST-Link/releases/latest)（`PGST-Release-1.0.1-27263398.zip`，含 UE4SS 加载器，解压即装）
+>
+> Steam 库列表里有已拔出的硬盘或失效盘符时，安装器会跳过该库，继续查找游戏。遇到过「找不到驱动器」的用户请完整解压新版，从新目录运行接收端。
 >
 > Windows 64 位 · Steam 版 **仅支持 Build 27263398** · 单轴线性外设（LinearCmd）
 
